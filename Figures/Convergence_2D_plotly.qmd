@@ -53,7 +53,9 @@ fig.update_layout(
         showgrid=True,
         gridcolor='lightgray'),
     yaxis=dict(
-        title='Loss',
+        title=dict(
+            text='Loss', 
+            font=dict(color='#170f38')),
         type='log',
         autorange='reversed',
         tickvals=[0.01, 0.03, 0.03, 0.04, 0.06],
@@ -64,7 +66,10 @@ fig.update_layout(
         gridcolor='lightgray'
     ),
     yaxis2=dict(
-        title='Modes',
+        # title='Modes',
+        title=dict(
+            text='Modes', 
+            font=dict(color='#3a46f5')),
         overlaying='y',
         side='right',
         tickvals=[1, 2, 3],

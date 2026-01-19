@@ -12,16 +12,20 @@ project:
     # - "Template"
     - "Resources"
   type: website
-  output-dir: public
+  output-dir: docs
 
 
 format: 
   revealjs:
-    embed-resources: true
+    include-in-header:
+      - text: |
+          <script>
+            window.PlotlyConfig = {MathJaxConfig: 'local'};
+          </script>
     self-contained-math: true
+    html-math-method: mathjax
     css: Template/ENSTA.css
     smaller: true
-    # html-math-method: mathjax
     slide-number: c/t
     show-slide-number: all
     code-fold: true
